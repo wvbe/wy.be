@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wybe Minnebo — The Construct</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#fafffc;color:#10231f;font: bold 14px 'Courier New',monospace}
+canvas,header,footer{position:fixed;inset:0;width:100%;height:100%}
+canvas{touch-action:none;cursor:crosshair}
+header,footer,nav,button,span{display:flex;align-items:center;gap:12px}
+header,footer{pointer-events:none;justify-content:space-between;height:auto;padding:clamp(18px,4vw,60px);bottom:auto}
+footer{bottom:0;top:auto}
+nav{gap:3vw}
+button,a{pointer-events:auto;font:inherit;color:inherit;text-decoration:none;cursor:pointer}
+a:hover,button:hover{color:#008e59}
+a:after{content:' ↗';color:#00ab6b}
+button{background:white;border:2px solid;box-shadow:3px 3px #10231f;padding:11px 15px}
+button:active{transform:translate(2px,2px);box-shadow:none}
+svg{width:26px;height:24px}
+kbd{border:1px solid;padding:3px 6px;border-radius:3px;box-shadow:0 2px}
+@media(max-width:620px){body{font-size:12px}a:after,kbd,.surname{display:none}header span{gap:6px}button{padding:8px;gap:6px}}
+</style>
+<canvas aria-label="Wybe walking in a virtual world. Click or tap to move, use arrow keys or WASD, and press Space to change outfit."></canvas>
+<header><span><svg viewBox="0 0 11 10"><path fill="#00d587" d="M2 0h1v1H2zm6 0h1v1H8zM3 1h1v1H3zm4 0h1v1H7zM2 2h7v1h1v1h1v4h-1V6H9v3H8V7H3v2H2V6H1v2H0V4h1V3h1zm1 2v1h1V4zm4 0v1h1V4zM1 9h2v1H1zm7 0h2v1H8z" fill-rule="evenodd"/></svg>Wybe<b class="surname">Minnebo</b></span>
+<nav><a href="https://github.com/wvbe">Code</a><a href="https://www.instagram.com/wvvbe/">Photo</a><a href="https://www.linkedin.com/in/wybe/">Work</a></nav></header>
+<footer><span><kbd>← ↑ ↓ →</kbd> Click to move</span>
+<button><svg viewBox="0 0 13 12"><path fill="currentColor" d="M3 0h2v1h3V0h2v1h2v2h1v2h-3v7H3V5H0V3h1V1h2z"/></svg>Change outfit</button></footer>
+<script src="world.js"></script>
+</html>
